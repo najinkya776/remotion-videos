@@ -1,0 +1,22 @@
+{
+  "name": "remotion-videos",
+  "version": "1.0.0",
+  "description": "General-purpose Remotion video generation studio (Claude-authored compositions)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render PrismaticIntro out/PrismaticIntro.mp4",
+    "render:marketing": "remotion render MarketingVideo out/PrismaticMarketing.mp4",
+    "render:reel": "remotion render InstaReelAd out/PrismaticReelAd.mp4",
+    "music": "node scripts/genmusic.js"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.479",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.479"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.0",
+    "typescript": "5.9.3"
+  }
+}
